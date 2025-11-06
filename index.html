@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Full Screen Background</title>
+    <style>
+        /* Скидаємо відступи браузера */
+        body, html {
+            height: 100%;
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        .hero-image {
+            /* Вказуємо шлях до картинки */
+            background-image: url('https://preview.redd.it/big-monke-flips-you-off-what-u-do-v0-861gk9gqka0c1.png?auto=webp&s=4ffd6a12783c45e1a56bb7c19a57ead83aaa4f33');
+
+            /* Встановлюємо висоту на 100% висоти екрану (viewport height) */
+            height: 100vh;
+
+            /* Ці властивості центрують і масштабують картинку */
+            background-position: center;
+            background-repeat: no-repeat;
+            
+            /* Це найголовніша властивість! */
+            background-size: cover; /* Масштабує картинку, щоб вона покрила ВЕСЬ екран,
+                                      зберігаючи пропорції (може обрізати краї) */
+
+            /* Для демонстрації тексту поверх */
+            color: white;
+            text-align: center;
+            padding-top: 150px;
+            font-size: 2rem;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="hero-image">
+        <h1></h1>
+       
+    </div>
+
+    </body>
+</html>
